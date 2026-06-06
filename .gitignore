@@ -1,0 +1,10 @@
+# Dependency (Ukuran sangat besar dan bisa diinstall ulang dengan 'npm install')
+node_modules/
+
+# File logs jika nanti ada error tracking
+*.log
+npm-debug.log*
+
+# File sistem OS yang tidak diperlukan
+.DS_Store
+Thumbs.db
